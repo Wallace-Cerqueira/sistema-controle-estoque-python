@@ -1,0 +1,18 @@
+[
+    {
+        "tipo": "saida",
+        "c\u00f3digo": "1",
+        "produto": "sal",
+        "qtd": 1,
+        "funcion\u00e1rio": "wallace",
+        "data": "07/03/2026 21:14"
+    },
+    {
+        "tipo": "entrada",
+        "c\u00f3digo": "2",
+        "produto": "cafe",
+        "qtd": 20,
+        "funcion\u00e1rio": "marilia",
+        "data": "07/03/2026 21:15"
+    }
+]
